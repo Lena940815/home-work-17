@@ -1,0 +1,18 @@
+:root {
+  --white-color: #ffffff;
+  --main-color: #121212;
+
+  --primary: #a27b5c;
+  --primary-00:#FCF7EF;
+  --primary-10: #6c523d;
+  --primary-20: #36291f;
+
+  --grey: #7f7f7f;
+  --grey-10: #e3e3e3;
+
+  --red: #f14c35;
+
+  --basic-font-size: 16px;
+  --basic-font-family: "DMSans", "Franklin Gothic Medium", "Arial Narrow", Arial,
+    sans-serif;
+}
